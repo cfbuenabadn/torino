@@ -98,3 +98,12 @@ TORINO_FILTER_SAMPLES=samples.txt Rscript run_torino_factorization.R gene.csv 10
 ```
 
 The output RDS contains `$gene`, `$torino` (the factorization result), `$K`, and `$coords_all` (position names before any column merging).
+
+## Downstream analysis
+
+This package produces the factorization. To turn components into discrete
+**coverage patterns** with exon boundaries — resolved using splice junctions,
+and optionally annotated against a reference — and to score isoforms for
+tissue-specific usage with **SSMD**, p-values and FDR, see
+[torino_utils](https://github.com/cfbuenabadn/torino_utils). It includes a
+self-contained worked example on macaque *SYNGR1*.
